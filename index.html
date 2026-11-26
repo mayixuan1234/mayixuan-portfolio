@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>马怡煖 · 全栈工程师 · 作品集</title>
-<meta name="description" content="2026 届软件工程应届生，全栈开发，独立完成医疗问答系统并上线 3 个真实项目。">
+<meta name="description" content="2026 届软件工程应届生，全栈开发，独立完成医疗问答系统并上线 4 个真实项目。">
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -180,6 +180,17 @@
     footer{padding:24px}
   }
 </style>
+<style>
+  /* ===== 图片即入口：点击截图直接打开演示视频 ===== */
+  .shot-link{position:relative;display:block;width:100%;border-radius:16px;overflow:hidden;text-decoration:none}
+  .shot-link .shot-img{border-radius:16px;transition:filter .18s ease}
+  .shot-link:hover .shot-img{filter:brightness(.88)}
+  .shot-link .play-badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    background:rgba(15,58,94,.85);color:#fff;font-size:14.5px;font-weight:600;letter-spacing:.02em;
+    padding:9px 18px;border-radius:999px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .18s ease}
+  .shot-link:hover .play-badge{opacity:1}
+  @media(max-width:980px){.shot-link .play-badge{opacity:.95;font-size:13.5px;padding:7px 14px}}
+</style>
 </head>
 <body>
 
@@ -196,7 +207,8 @@
       <a href="#p3" data-sec="p3"><span class="no">03</span>订单分析平台</a>
       <a href="#p4" data-sec="p4"><span class="no">04</span>抽抽乐记录器</a>
       <a href="#p5" data-sec="p5"><span class="no">05</span>生活工作台</a>
-      <a href="#end" data-sec="end"><span class="no">06</span>联系</a>
+      <a href="#p6" data-sec="p6"><span class="no">06</span>塔罗</a>
+      <a href="#end" data-sec="end"><span class="no">07</span>联系</a>
     </nav>
   </div>
   <div class="foot">2026 届 · 福州 · 随时到岗<br>3338329122@qq.com</div>
@@ -210,7 +222,7 @@
 </div>
 <nav class="mnav" id="mnav">
   <a href="#cover">首页</a><a href="#p1">医疗问答系统</a><a href="#p2">Vector RAG</a>
-  <a href="#p3">订单分析平台</a><a href="#p4">抽抽乐记录器</a><a href="#p5">生活工作台</a><a href="#end">联系</a>
+  <a href="#p3">订单分析平台</a><a href="#p4">抽抽乐记录器</a><a href="#p5">生活工作台</a><a href="#p6">塔罗</a><a href="#end">联系</a>
 </nav>
 
 <main>
@@ -222,8 +234,8 @@
         <h1>马怡煖 · 全栈开发作品集</h1>
         <div class="role">全栈工程师 · 前端开发 · 小程序开发 · 数据处理 · 2026 届</div>
         <p class="lede">
-          独立完成医疗问答系统（优秀毕设 90 分），毕业后上线 3 个真实项目，
-          服务 1000+ 用户、处理 6.8 万行订单数据。
+          独立完成医疗问答系统（优秀毕设 90 分），毕业后上线 4 个真实项目，
+          服务 1000+ 用户、处理 6.2 万行订单明细。
         </p>
         <div class="tags">
           <span>全栈上线</span><span>Vue / Java</span><span>Python</span><span>数据处理</span><span>有真实用户</span>
@@ -240,8 +252,8 @@
         <div class="row"><span>学历</span><b>2026 届 · 软件工程（专升本）</b></div>
         <div class="row"><span>坐标</span><b>福州 · 随时到岗</b></div>
         <div class="row"><span>主推项目</span><b>医疗问答系统（优秀毕设 90 分）</b></div>
-        <div class="row"><span>上线项目</span><b>3 个 · 1,000+ 用户</b></div>
-        <div class="row"><span>数据规模</span><b>6.8 万+ 订单 · 18 万问答对</b></div>
+        <div class="row"><span>上线项目</span><b>4 个 · 1,000+ 用户</b></div>
+        <div class="row"><span>数据规模</span><b>订单 6.2 万行 · 问答对 18 万</b></div>
         <div class="row"><span>方向</span><b>全栈开发 · 独立上线</b></div>
       </aside>
     </div>
@@ -258,8 +270,11 @@
       </div>
       <div class="cols">
         <div class="shot-col">
-          <img class="shot-img" src="images/p1-bishi.png" alt="医疗问答系统 · 毕设截图">
-          <div style="margin-top:12px"><a class="btn btn-solid" href="https://www.feicut.com/fv/FV1bodmkz2xv?cm=1&fc=12&p=0" target="_blank" rel="noopener">🎬 查看演示视频（飞咔）</a></div>
+          <a class="shot-link" href="https://aka.doubaocdn.com/s/rYAManGczk" target="_blank" rel="noopener" title="点击查看毕设系统讲解视频（18:39）">
+            <img class="shot-img no-zoom" src="images/p1-bishi.png" alt="医疗问答系统 · 毕设截图">
+            <span class="play-badge">▶ 点击查看讲解视频 · 18:39</span>
+          </a>
+          <div style="margin-top:12px"><a class="btn btn-solid" href="https://aka.doubaocdn.com/s/rYAManGczk" target="_blank" rel="noopener">🎬 查看演示视频 · 18:39</a></div>
         </div>
         <div class="body">
           <p>针对通用大模型在医疗场景的"幻觉"问题，独立设计并实现图谱增强型 RAG 问答系统。用 Python 从 Huatuo-26M 数据集抽取实体关系，构建 <b>50 万+ 实体、125 万+ 关系边</b>的医疗知识图谱，以 MySQL 轻量化存储替代 Neo4j；按"图谱检索 → 结构化 Prompt → 通义千问生成"链路抑制幻觉。支持文本+图片多模态问答、ECharts 图谱可视化（BFS 最短路径）。Spring Boot + Vue3 全栈实现，70 个测试用例全过。</p>
@@ -296,26 +311,30 @@
       <div class="pmeta"><span class="badge" onclick="openModal('sovoModal')">作品展二等奖 · 点我看证书</span><span class="time mono">2025.07 – 2025.10</span></div>
       <div class="cols">
         <div class="shot-col">
-          <img class="shot-img" src="images/p2-rag.png" alt="Vector RAG 医疗问答助手 · 用药管理模块">
-          <div style="margin-top:12px"><a class="btn btn-solid" href="https://www.feicut.com/fv/FV1bodmkz2xv?cm=1&fc=12&p=0" target="_blank" rel="noopener">🎬 查看演示视频（飞咔）</a></div>
+          <a class="shot-link" href="https://aka.doubaocdn.com/s/MUxdMjGtcq" target="_blank" rel="noopener" title="点击查看 RAG 演示视频（6:29）">
+            <img class="shot-img no-zoom" src="images/p2-rag.png" alt="Vector RAG 医疗问答助手 · 用药管理模块">
+            <span class="play-badge">▶ 点击查看演示视频 · 6:29</span>
+          </a>
+          <div style="margin-top:12px"><a class="btn btn-solid" href="https://aka.doubaocdn.com/s/MUxdMjGtcq" target="_blank" rel="noopener">🎬 查看演示视频 · 6:29</a></div>
         </div>
         <div class="body">
-          <p>实践学期独立作品。从 Huatuo26M 数据集清洗出约 18 万条医患问答对、切块为 183 万文本片段，用 <b>text2vec-base-chinese</b> 编码为 384 维向量、建 FAISS 索引（GPU 加速）实现毫秒级检索，融合通义千问 API 流式输出。基于 Gradio 做「医疗咨询 / 用药管理 / 健康档案 / 对话历史」四模块，提示词约束模型按症状分析、用药指导等 7 个结构化模块输出，规避幻觉。</p>
+          <p>实践学期独立作品。从 Huatuo26M 数据集清洗出约 18 万条医患问答对、切块为 183 万文本片段，用 <b>text2vec-base-chinese</b> 编码为 768 维向量、建 FAISS 索引（GPU 加速）实现毫秒级检索，融合通义千问 API 流式输出。基于 Gradio 做「医疗咨询 / 用药管理 / 健康档案 / 对话历史」四模块，提示词约束模型按症状分析、用药指导等 7 个结构化模块输出，规避幻觉。</p>
           <div class="nums">
             <div class="n"><div class="v">18 万</div><div class="l">问答对 / 183 万片段</div></div>
-            <div class="n"><div class="v">384 维</div><div class="l">text2vec 向量</div></div>
-            <div class="n"><div class="v">90%</div><div class="l">问答准确率</div></div>
-            <div class="n"><div class="v">95%</div><div class="l">病史记忆率</div></div>
+            <div class="n"><div class="v">768 维</div><div class="l">text2vec 向量</div></div>
+            <div class="n"><div class="v">90%</div><div class="l">用药字段提取准确率</div></div>
+            <div class="n"><div class="v">95%</div><div class="l">多轮病史留存率</div></div>
           </div>
+          <div class="note">📌 口径说明：90% 指用药方案字段的正则提取准确率，95% 指多轮对话中病史信息的留存率，两者都不是整轮问答的语义准确率。</div>
           <div class="stack"><span>Python</span><span>text2vec-base-chinese</span><span>FAISS</span><span>通义千问 API</span><span>Gradio</span></div>
           <details>
             <summary>展开技术细节</summary>
             <div class="body-in">
               <ul>
                 <li><b>数据：</b>Huatuo26M（约 18 万医患问答对）清洗为 JSONL，切块生成约 183 万规范片段。</li>
-                <li><b>向量化：</b>text2vec-base-chinese → 384 维向量，FAISS 建索引并启用 GPU 加速。</li>
+                <li><b>向量化：</b>text2vec-base-chinese → 768 维向量，FAISS 建索引并启用 GPU 加速。</li>
                 <li><b>生成：</b>Top-K 检索 + 历史对话拼入结构化 Prompt → 通义千问 API 流式逐字输出。</li>
-                <li><b>功能闭环：</b>用药方案正则提取（90% 准确率）、健康档案、按日期回溯对话，JSON 本地持久化。</li>
+                <li><b>功能闭环：</b>用药方案正则提取（字段提取准确率 90%）、健康档案、按日期回溯对话，JSON 本地持久化。</li>
                 <li><b>工程取舍：</b>本地显存不足以微调大模型，改用「向量检索 + API」零训练成本方案。</li>
               </ul>
             </div>
@@ -329,15 +348,15 @@
   <section class="panel" id="p3">
     <div class="wrap">
       <div class="kicker">03 · 个人项目 · 真实落地</div>
-      <div class="ptitle">十万级订单数据分析平台</div>
+      <div class="ptitle">6.2 万行订单 · 订单数据分析平台</div>
       <div class="pmeta"><span class="badge">多管理员轮班 · Cloudflare Pages</span><span class="time mono">2026.07 – 至今</span></div>
       <div class="cols">
         <img class="shot-img" src="images/p3-order.png" alt="订单数据分析平台截图">
         <div class="body">
           <p>为粉丝社群活动运营方开发的浏览器端数据审核平台：管理员上传微店 / 来豹接龙导出的 Excel，浏览器本地解析，自动完成主订单统计、碎卡兑换审核与集赞礼兑核对；多管理员分班协作，通过 Cloudflare Workers KV 云端同步两套审核小表，全程修改留痕、可追溯。</p>
-          <div class="note">✅ 已被社群实际采纳：主订单 6.8 万行本地解析不卡 UI，叠加碎卡兑换、集赞礼兑等多 Sheet（约 1 万行），自动生成查询表替代人工对账。</div>
+          <div class="note">✅ 已被社群实际采纳：主订单 6.2 万行明细（连同活动与补邮共 6.8 万条记录）本地解析不卡 UI，叠加碎卡兑换、集赞礼兑等多 Sheet（约 1 万行），自动生成查询表替代人工对账。</div>
           <div class="nums">
-            <div class="n"><div class="v">6.8 万</div><div class="l">行主订单本地解析</div></div>
+            <div class="n"><div class="v">6.2 万</div><div class="l">行订单明细 · 总记录 6.8 万</div></div>
             <div class="n"><div class="v">3,400+</div><div class="l">分析用户</div></div>
             <div class="n"><div class="v">4 班</div><div class="l">多管理员轮班</div></div>
             <div class="n"><div class="v">KV</div><div class="l">云端小表同步</div></div>
@@ -351,7 +370,7 @@
             <summary>展开技术细节</summary>
             <div class="body-in">
               <ul>
-                <li><b>主订单分析：</b>SheetJS 兼容 UTF-8/GBK 解析 6.8 万行 Excel，本地计算卡型分布、销量 TOP、用户统计、活动期与满赠达标，不卡 UI；ECharts 出图。</li>
+                <li><b>主订单分析：</b>SheetJS 兼容 UTF-8/GBK 解析 6.2 万行明细、合计 6.8 万条记录的 Excel，本地计算卡型分布、销量 TOP、用户统计、活动期与满赠达标，不卡 UI；ECharts 出图。</li>
                 <li><b>碎卡兑换审核：</b>按"提交"聚合兑换请求，支持通过 / 未找到用户 / 人工放行，每条客服修改写入历史表。</li>
                 <li><b>集赞礼兑核对：</b>三 Sheet（通过 / 重复问卷 / 不通过）导入核对，人工指定微信昵称归属，自动重算并留痕。</li>
                 <li><b>多班协作：</b>大表本地不上云，云端只存两套审核小表（KV 整份快照）；登录自动探测合并，保存前先拉云端再写回，降低并发覆盖。</li>
@@ -439,20 +458,67 @@
     </div>
   </section>
 
-  <!-- 06 联系 -->
+  <!-- 06 塔罗学习笔记 -->
+  <section class="panel" id="p6">
+    <div class="wrap">
+      <div class="kicker">06 · 个人项目 · AI 工具实践</div>
+      <div class="ptitle">塔罗学习笔记 · 多模型 AI 解读工具</div>
+      <div class="pmeta"><span class="badge">个人项目 · 已上线（Cloudflare Pages）</span></div>
+      <div class="body">
+        <p>一个把「抽牌工具」和「多模型 AI 解读」合在一起的塔罗学习站点，重点在提示词设计与多模型适配。</p>
+        <div style="margin-top:16px;font-size:15px;font-weight:800;color:var(--blue-deep)">功能要点</div>
+        <ul style="margin:8px 0 0;padding-left:18px;font-size:15.5px;line-height:1.8">
+          <li>78 张牌完整牌库，按大阿卡纳与四元素分类，支持正逆位</li>
+          <li>抽牌自测与三牌阵（现状 / 阻碍 / 建议），含历史记录</li>
+          <li>接入智谱、DeepSeek、通义千问、OpenAI、Moonshot、Claude 六家模型，同时支持 OpenAI 兼容协议与 Anthropic 自定义接口</li>
+          <li>同一问题可切换模型对比输出，用于观察不同模型下提示词的稳定性差异</li>
+        </ul>
+        <div style="margin-top:18px;font-size:15px;font-weight:800;color:var(--blue-deep)">界面截图</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:10px;align-items:start">
+          <figure style="margin:0">
+            <img class="shot-img-v" src="images/tarot/tarot-01-shuffle.png" alt="塔罗学习笔记 · 三牌阵抽牌界面" loading="lazy">
+            <figcaption style="margin-top:7px;font-size:12px;color:var(--ink2);line-height:1.55">三牌阵抽牌界面：扇形牌堆，洗完牌后依次抽出「现状 / 阻碍 / 建议」</figcaption>
+          </figure>
+          <figure style="margin:0">
+            <img class="shot-img-v" src="images/tarot/tarot-02-draw.png" alt="塔罗学习笔记 · 抽牌结果" loading="lazy">
+            <figcaption style="margin-top:7px;font-size:12px;color:var(--ink2);line-height:1.55">抽牌结果：三张牌带正逆位与关键词，下方进入解读</figcaption>
+          </figure>
+          <figure style="margin:0">
+            <img class="shot-img-v" src="images/tarot/tarot-03-reading.png" alt="塔罗学习笔记 · 解读结果页" loading="lazy">
+            <figcaption style="margin-top:7px;font-size:12px;color:var(--ink2);line-height:1.55">解读结果页：牌义解读 + AI 深度解读入口</figcaption>
+          </figure>
+          <figure style="margin:0">
+            <img class="shot-img-v" src="images/tarot/tarot-04-home.png" alt="塔罗学习笔记 · 主页" loading="lazy">
+            <figcaption style="margin-top:7px;font-size:12px;color:var(--ink2);line-height:1.55">主页：78 张牌图鉴、牌库分类、开始占卜</figcaption>
+          </figure>
+        </div>
+        <div style="margin-top:16px;font-size:15px;font-weight:800;color:var(--blue-deep)">工程取舍</div>
+        <ul style="margin:8px 0 0;padding-left:18px;font-size:15.5px;line-height:1.8">
+          <li><b>API Key 只保存在用户浏览器本地（localStorage），不上传服务端</b>，换取零密钥泄露风险；代价是无账号体系、无法多端同步</li>
+          <li>图片素材标注 MIT 授权来源，页面上明示来源</li>
+          <li><b>已知不足：</b>缺少对 AI 解读效果的自动化验证，目前依赖人工反复试同一组牌面比对输出稳定性</li>
+        </ul>
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+          <a class="link" href="https://tarot-learner.pages.dev/" target="_blank" rel="noopener">在线访问 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 联系 -->
   <section class="panel end" id="end">
     <div class="wrap">
-      <div class="kicker">06 · CONTACT</div>
+      <div class="kicker">07 · CONTACT</div>
       <h2>欢迎聊聊 · 随时到岗</h2>
       <p>2026 届软件工程应届生，全栈开发方向，期望地点福州。<br>
-         独立完成医疗问答系统（优秀毕设 90 分），已上线 3 个真实项目。</p>
+         独立完成医疗问答系统（优秀毕设 90 分），已上线 4 个真实项目。</p>
       <div class="contacts">
         <div class="crow"><span class="val">✉️ 3338329122@qq.com</span><button class="copybtn" onclick="copyText('3338329122@qq.com','邮箱')">📋 点击复制</button></div>
         <div class="crow"><span class="val">📱 13665029873</span><button class="copybtn" onclick="copyText('13665029873','电话')">📋 点击复制</button></div>
         <div class="crow"><span class="val">💬 微信（扫码添加）</span><button class="copybtn" onclick="openModal('wxModal')">打开二维码</button></div>
         <div class="crow"><span class="val">🐙 GitHub</span><a class="copybtn" href="https://github.com/mayixuan1234" target="_blank" rel="noopener">前往主页</a></div>
-        <div class="crow"><span class="val">🎬 飞咔演示视频</span><a class="copybtn" href="https://www.feicut.com/fv/FV1bodmkz2xv?cm=1&amp;fc=12&amp;p=0" target="_blank" rel="noopener">打开</a></div>
-        <div class="crow"><span class="val">🎬 作品集二维码</span><button class="copybtn" onclick="openModal('fkModal')">打开二维码</button></div>
+        <div class="crow"><span class="val">🎬 毕设讲解 18:39</span><a class="copybtn" href="https://aka.doubaocdn.com/s/rYAManGczk" target="_blank" rel="noopener">观看</a></div>
+        <div class="crow"><span class="val">🎬 RAG 演示 6:29</span><a class="copybtn" href="https://aka.doubaocdn.com/s/MUxdMjGtcq" target="_blank" rel="noopener">观看</a></div>
       </div>
     </div>
   </section>
@@ -507,7 +573,7 @@
 <script>
   // 导航高亮
   const links=document.querySelectorAll('.nav a');
-  const panels=['cover','p1','p2','p3','p4','p5','end'].map(id=>document.getElementById(id));
+  const panels=['cover','p1','p2','p3','p4','p5','p6','end'].map(id=>document.getElementById(id));
   const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('active',a.dataset.sec===e.target.id));})},{threshold:.5});
   panels.forEach(p=>io.observe(p));
 
@@ -547,5 +613,242 @@
   function closeModal(e,id){if(e.target.id===id)closeModalDirect(id)}
   function closeModalDirect(id){document.getElementById(id).classList.remove('open')}
 </script>
+
+<!-- ===== 图片放大查看器（原生实现，独立命名空间 pfz-，无外部依赖） ===== -->
+<style>
+  /* 图片放大查看器 —— 独立命名空间，不覆盖现有样式 */
+  #pfzOverlay{position:fixed;inset:0;z-index:900;display:none;background:rgba(0,0,0,.9)}
+  #pfzOverlay.open{display:block}
+  #pfzStage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    overflow:hidden;touch-action:none;cursor:zoom-out}
+  #pfzImg{max-width:92vw;max-height:86vh;object-fit:contain;border-radius:6px;
+    transform-origin:center center;will-change:transform;cursor:grab;
+    user-select:none;-webkit-user-select:none;-webkit-user-drag:none;
+    box-shadow:0 18px 60px rgba(0,0,0,.55);background:#111}
+  #pfzImg.pfz-grabbing{cursor:grabbing}
+  .pfz-btn{position:absolute;z-index:2;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.14);color:#fff;font-size:13px;line-height:1;
+    padding:10px 15px;border-radius:999px;cursor:pointer;font-family:inherit;
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    transition:background .2s,border-color .2s,transform .1s}
+  .pfz-btn:hover{background:var(--blue,#1F5CAC);border-color:var(--blue,#1F5CAC)}
+  .pfz-btn:active{transform:scale(.96)}
+  .pfz-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  #pfzClose{top:18px;right:18px}
+  #pfzOpenTab{bottom:18px;right:18px}
+  #pfzZoomTag{position:absolute;top:18px;left:18px;z-index:2;color:#fff;font-size:12.5px;
+    font-variant-numeric:tabular-nums;padding:9px 13px;border-radius:999px;
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);pointer-events:none}
+  #pfzHint{position:absolute;bottom:22px;left:0;right:0;text-align:center;z-index:2;
+    color:rgba(255,255,255,.7);font-size:12.5px;letter-spacing:.02em;pointer-events:none}
+  body.pfz-lock{overflow:hidden}
+  .shot-img,.shot-img-v{cursor:zoom-in}
+  @media (max-width:640px){#pfzHint{display:none}}
+</style>
+
+<div id="pfzOverlay" role="dialog" aria-modal="true" aria-label="图片放大查看">
+  <div id="pfzStage">
+    <img id="pfzImg" alt="" draggable="false">
+  </div>
+  <div id="pfzZoomTag" aria-live="polite">100%</div>
+  <button type="button" class="pfz-btn" id="pfzClose" aria-label="关闭放大查看">✕ 关闭</button>
+  <button type="button" class="pfz-btn" id="pfzOpenTab" aria-label="在新窗口打开原图">⤢ 在新窗口打开</button>
+  <div id="pfzHint">滚轮缩放 · 按住拖拽平移 · 双击 1x/2x · ESC 关闭</div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var MIN=0.5, MAX=4, STEP=1.15, SMALL=120;
+  var overlay=document.getElementById('pfzOverlay'),
+      stage=document.getElementById('pfzStage'),
+      img=document.getElementById('pfzImg'),
+      tag=document.getElementById('pfzZoomTag'),
+      btnClose=document.getElementById('pfzClose'),
+      btnOpen=document.getElementById('pfzOpenTab');
+  if(!overlay||!stage||!img) return;
+
+  var scale=1, tx=0, ty=0, curSrc='', prevOverflow=null,
+      dragging=false, startX=0, startY=0, baseX=0, baseY=0,
+      pinchDist=0, touchMode=0, lastTap=0;
+
+  function isOpen(){ return overlay.classList.contains('open'); }
+
+  function apply(){
+    img.style.transform='translate('+tx+'px,'+ty+'px) scale('+scale+')';
+    tag.textContent=Math.round(scale*100)+'%';
+    img.classList.toggle('pfz-grabbing', dragging);
+  }
+
+  function limits(){
+    var sw=stage.clientWidth, sh=stage.clientHeight;
+    var bw=img.clientWidth||img.naturalWidth||0, bh=img.clientHeight||img.naturalHeight||0;
+    return { x:Math.max(0,(bw*scale-sw)/2), y:Math.max(0,(bh*scale-sh)/2) };
+  }
+
+  function normalize(){
+    if(scale<=1){ scale=Math.min(scale,1); tx=0; ty=0; }
+    var m=limits();
+    if(tx<-m.x) tx=-m.x; if(tx>m.x) tx=m.x;
+    if(ty<-m.y) ty=-m.y; if(ty>m.y) ty=m.y;
+  }
+
+  function zoomTo(next, cx, cy){
+    next=Math.max(MIN, Math.min(MAX, next));
+    if(Math.abs(next-scale)<1e-4) return;
+    var r=stage.getBoundingClientRect();
+    var mx=(typeof cx==='number')?cx:(r.left+r.width/2);
+    var my=(typeof cy==='number')?cy:(r.top+r.height/2);
+    var dx=mx-(r.left+r.width/2+tx), dy=my-(r.top+r.height/2+ty);
+    var k=next/scale;
+    tx=tx+dx*(1-k);
+    ty=ty+dy*(1-k);
+    scale=next;
+    normalize(); apply();
+  }
+
+  function open(src, alt){
+    curSrc=src;
+    img.style.transform='translate(0px,0px) scale(1)';
+    img.src=src; img.alt=alt||'';
+    scale=1; tx=0; ty=0; dragging=false; pinchDist=0; touchMode=0;
+    prevOverflow=document.body.style.overflow;
+    document.body.classList.add('pfz-lock');
+    document.body.style.overflow='hidden';
+    overlay.classList.add('open');
+    btnOpen.setAttribute('aria-label','在新窗口打开原图'+(alt?('：'+alt):''));
+    img.setAttribute('aria-label','放大查看中的图片'+(alt?('：'+alt):''));
+    requestAnimationFrame(function(){ normalize(); apply(); });
+    try{ btnClose.focus({preventScroll:true}); }catch(e){ btnClose.focus(); }
+  }
+
+  function close(){
+    overlay.classList.remove('open');
+    document.body.classList.remove('pfz-lock');
+    document.body.style.overflow=(prevOverflow===null?'':prevOverflow);
+    prevOverflow=null;
+    scale=1; tx=0; ty=0; dragging=false; pinchDist=0; touchMode=0; lastTap=0;
+    img.style.transform='translate(0px,0px) scale(1)';
+    tag.textContent='100%';
+    img.classList.remove('pfz-grabbing');
+  }
+
+  /* ---- 事件委托：页面上所有非小图标 img 均可点击放大 ---- */
+  document.addEventListener('click', function(e){
+    var t=e.target;
+    if(!t||t.tagName!=='IMG') return;
+    if(t.id==='pfzImg') return;
+    if(t.closest('#pfzOverlay')) return;
+    if(t.classList.contains('no-zoom')||t.closest('.no-zoom')) return;
+    var s=t.getAttribute('src')||'';
+    if(!s||/^data:/i.test(s)&&s.length<400) return;
+    if(/\.svg(\?|#|$)/i.test(s)) return;
+    if(t.naturalWidth>0&&t.naturalHeight>0&&t.naturalWidth<SMALL&&t.naturalHeight<SMALL) return;
+    if(isOpen()) return;
+    var a=t.closest('a');
+    if(a) e.preventDefault();
+    open(s, t.getAttribute('alt')||'');
+  }, false);
+
+  /* 点击遮罩空白关闭 */
+  stage.addEventListener('click', function(e){ if(e.target===stage) close(); });
+  btnClose.addEventListener('click', function(e){ e.stopPropagation(); close(); });
+  btnOpen.addEventListener('click', function(e){
+    e.stopPropagation();
+    if(curSrc) window.open(curSrc,'_blank','noopener');
+  });
+
+  /* 滚轮缩放（以鼠标位置为锚点） */
+  stage.addEventListener('wheel', function(e){
+    if(!isOpen()) return;
+    e.preventDefault();
+    var f=e.deltaY<0?STEP:1/STEP;
+    zoomTo(scale*f, e.clientX, e.clientY);
+  }, {passive:false});
+
+  /* 双击在 1x / 2x 之间切换 */
+  img.addEventListener('dblclick', function(e){
+    if(!isOpen()) return;
+    e.preventDefault(); e.stopPropagation();
+    if(scale>1.01) zoomTo(1);
+    else zoomTo(2, e.clientX, e.clientY);
+  });
+
+  /* 鼠标拖拽平移 */
+  img.addEventListener('mousedown', function(e){
+    if(!isOpen()||e.button!==0||scale<=1) return;
+    e.preventDefault();
+    dragging=true; startX=e.clientX; startY=e.clientY; baseX=tx; baseY=ty; apply();
+  });
+  window.addEventListener('mousemove', function(e){
+    if(!dragging) return;
+    e.preventDefault();
+    tx=baseX+(e.clientX-startX);
+    ty=baseY+(e.clientY-startY);
+    normalize(); apply();
+  });
+  window.addEventListener('mouseup', function(){
+    if(dragging){ dragging=false; apply(); }
+  });
+
+  /* ESC 关闭 */
+  window.addEventListener('keydown', function(e){
+    if(!isOpen()) return;
+    if(e.key==='Escape'||e.key==='Esc'){ e.preventDefault(); close(); }
+  });
+
+  /* 触屏：单指平移 / 双指捏合缩放 / 双击切换 */
+  function dist(a,b){
+    var dx=a.clientX-b.clientX, dy=a.clientY-b.clientY;
+    return Math.sqrt(dx*dx+dy*dy);
+  }
+  stage.addEventListener('touchstart', function(e){
+    if(!isOpen()) return;
+    if(e.touches.length>=2){
+      pinchDist=dist(e.touches[0],e.touches[1]); touchMode=2;
+    }else if(e.touches.length===1){
+      touchMode=1;
+      startX=e.touches[0].clientX; startY=e.touches[0].clientY; baseX=tx; baseY=ty;
+      var now=Date.now();
+      if(now-lastTap<300){
+        lastTap=0;
+        if(scale>1.01) zoomTo(1); else zoomTo(2, e.touches[0].clientX, e.touches[0].clientY);
+      }else{ lastTap=now; }
+    }
+  }, {passive:true});
+
+  stage.addEventListener('touchmove', function(e){
+    if(!isOpen()) return;
+    if(touchMode===2&&e.touches.length>=2){
+      e.preventDefault();
+      var d=dist(e.touches[0],e.touches[1]);
+      if(pinchDist>0&&d>0){
+        var mx=(e.touches[0].clientX+e.touches[1].clientX)/2;
+        var my=(e.touches[0].clientY+e.touches[1].clientY)/2;
+        zoomTo(scale*(d/pinchDist), mx, my);
+      }
+      pinchDist=d;
+      return;
+    }
+    if(touchMode===1&&e.touches.length===1&&scale>1){
+      e.preventDefault();
+      tx=baseX+(e.touches[0].clientX-startX);
+      ty=baseY+(e.touches[0].clientY-startY);
+      normalize(); apply();
+    }
+  }, {passive:false});
+
+  stage.addEventListener('touchend', function(e){
+    if(e.touches.length===0){ touchMode=0; pinchDist=0; }
+    else if(e.touches.length===1){
+      touchMode=1; pinchDist=0;
+      startX=e.touches[0].clientX; startY=e.touches[0].clientY; baseX=tx; baseY=ty;
+    }
+  }, {passive:true});
+
+  img.addEventListener('load', function(){ if(isOpen()){ normalize(); apply(); } });
+})();
+</script>
+
 </body>
 </html>
