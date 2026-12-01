@@ -190,6 +190,14 @@
     padding:9px 18px;border-radius:999px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .18s ease}
   .shot-link:hover .play-badge{opacity:1}
   @media(max-width:980px){.shot-link .play-badge{opacity:.95;font-size:13.5px;padding:7px 14px}}
+  /* ===== 页面内播放器 ===== */
+  .shot-link[data-video]{cursor:pointer}
+  .shot-video{width:100%;display:block;border-radius:16px;background:#000;border:1px solid var(--lt-bd)}
+  .shot-tools{display:flex;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}
+  .shot-tools .btn{font-size:14px}
+  .shot-close{background:#fff;border:1px solid var(--lt-bd);color:var(--ink);border-radius:999px;
+    padding:7px 14px;font-size:13.5px;cursor:pointer;font-family:inherit}
+  .shot-close:hover{background:#f2f5f9}
 </style>
 </head>
 <body>
@@ -270,11 +278,15 @@
       </div>
       <div class="cols">
         <div class="shot-col">
-          <a class="shot-link" href="video/bishi-demo.mp4" target="_blank" rel="noopener" title="点击查看毕设系统讲解视频（18:39）">
+          <div class="shot-link" data-video="video/bishi-1.mp4" title="点击在页面内播放毕设系统讲解视频（共 18:39）">
             <img class="shot-img no-zoom" src="images/p1-bishi.png" alt="医疗问答系统 · 毕设截图">
-            <span class="play-badge">▶ 点击查看讲解视频 · 18:39</span>
-          </a>
-          <div style="margin-top:12px"><a class="btn btn-solid" href="video/bishi-demo.mp4" target="_blank" rel="noopener">🎬 查看演示视频 · 18:39</a></div>
+            <span class="play-badge">▶ 点击播放讲解视频 · 18:39</span>
+          </div>
+          <div class="shot-tools">
+            <button class="btn btn-solid" onclick="playInline(this)">🎬 第 1 段 0:00–9:20</button>
+            <button class="btn" data-src="video/bishi-2.mp4" onclick="playInline(this)">第 2 段 9:20–18:39</button>
+            <a class="btn" href="video/bishi-1.mp4" target="_blank" rel="noopener">新窗口打开</a>
+          </div>
         </div>
         <div class="body">
           <p>针对通用大模型在医疗场景的"幻觉"问题，独立设计并实现图谱增强型 RAG 问答系统。用 Python 从 Huatuo-26M 数据集抽取实体关系，构建 <b>50 万+ 实体、125 万+ 关系边</b>的医疗知识图谱，以 MySQL 轻量化存储替代 Neo4j；按"图谱检索 → 结构化 Prompt → 通义千问生成"链路抑制幻觉。支持文本+图片多模态问答、ECharts 图谱可视化（BFS 最短路径）。Spring Boot + Vue3 全栈实现，70 个测试用例全过。</p>
@@ -311,11 +323,14 @@
       <div class="pmeta"><span class="badge" onclick="openModal('sovoModal')">作品展二等奖 · 点我看证书</span><span class="time mono">2025.07 – 2025.10</span></div>
       <div class="cols">
         <div class="shot-col">
-          <a class="shot-link" href="video/vector-rag.mp4" target="_blank" rel="noopener" title="点击查看 RAG 演示视频（6:29）">
+          <div class="shot-link" data-video="video/vector-rag.mp4" title="点击在页面内播放 RAG 演示视频（6:29）">
             <img class="shot-img no-zoom" src="images/p2-rag.png" alt="Vector RAG 医疗问答助手 · 用药管理模块">
-            <span class="play-badge">▶ 点击查看演示视频 · 6:29</span>
-          </a>
-          <div style="margin-top:12px"><a class="btn btn-solid" href="video/vector-rag.mp4" target="_blank" rel="noopener">🎬 查看演示视频 · 6:29</a></div>
+            <span class="play-badge">▶ 点击播放演示视频 · 6:29</span>
+          </div>
+          <div class="shot-tools">
+            <button class="btn btn-solid" onclick="playInline(this)">🎬 页面内播放 · 6:29</button>
+            <a class="btn" href="video/vector-rag.mp4" target="_blank" rel="noopener">新窗口打开</a>
+          </div>
         </div>
         <div class="body">
           <p>实践学期独立作品。从 Huatuo26M 数据集清洗出约 18 万条医患问答对、切块为 183 万文本片段，用 <b>text2vec-base-chinese</b> 编码为 768 维向量、建 FAISS 索引（GPU 加速）实现毫秒级检索，融合通义千问 API 流式输出。基于 Gradio 做「医疗咨询 / 用药管理 / 健康档案 / 对话历史」四模块，提示词约束模型按症状分析、用药指导等 7 个结构化模块输出，规避幻觉。</p>
@@ -517,7 +532,7 @@
         <div class="crow"><span class="val">📱 13665029873</span><button class="copybtn" onclick="copyText('13665029873','电话')">📋 点击复制</button></div>
         <div class="crow"><span class="val">💬 微信（扫码添加）</span><button class="copybtn" onclick="openModal('wxModal')">打开二维码</button></div>
         <div class="crow"><span class="val">🐙 GitHub</span><a class="copybtn" href="https://github.com/mayixuan1234" target="_blank" rel="noopener">前往主页</a></div>
-        <div class="crow"><span class="val">🎬 毕设讲解 18:39</span><a class="copybtn" href="video/bishi-demo.mp4" target="_blank" rel="noopener">观看</a></div>
+        <div class="crow"><span class="val">🎬 毕设讲解 18:39（分两段）</span><a class="copybtn" href="video/bishi-1.mp4" target="_blank" rel="noopener">第1段</a><a class="copybtn" href="video/bishi-2.mp4" target="_blank" rel="noopener" style="margin-left:6px">第2段</a></div>
         <div class="crow"><span class="val">🎬 RAG 演示 6:29</span><a class="copybtn" href="video/vector-rag.mp4" target="_blank" rel="noopener">观看</a></div>
       </div>
     </div>
@@ -612,6 +627,38 @@
   function openModal(id){document.getElementById(id).classList.add('open')}
   function closeModal(e,id){if(e.target.id===id)closeModalDirect(id)}
   function closeModalDirect(id){document.getElementById(id).classList.remove('open')}
+  // ===== 页面内视频播放：点截图或按钮，原地换成播放器，不跳新窗口 =====
+  function mountPlayer(box){
+    if(!box || box.dataset.mounted==='1') return null;
+    var src=box.getAttribute('data-video');
+    var keep=box.innerHTML;
+    box.innerHTML='';
+    box.dataset.mounted='1';
+    var v=document.createElement('video');
+    v.className='shot-video'; v.controls=true; v.autoplay=true; v.playsInline=true;
+    v.preload='metadata'; v.setAttribute('controlsList','nodownload');
+    v.src=src;
+    box.appendChild(v);
+    v.addEventListener('error',function(){
+      box.innerHTML=keep; box.dataset.mounted='';
+      alert('视频加载失败，请用「新窗口打开」重试。');
+    });
+    return {video:v, restore:function(){ box.innerHTML=keep; box.dataset.mounted=''; }};
+  }
+  function playInline(btn){
+    var src=btn.getAttribute('data-src');
+    var col=btn.closest('.shot-col');
+    var box=col && col.querySelector('.shot-link[data-video]');
+    if(!box) return;
+    var mounted=mountPlayer(box);
+    var v=box.querySelector('video');
+    if(v && src && v.getAttribute('src')!==src) v.src=src;
+    box.scrollIntoView({behavior:'smooth',block:'center'});
+    if(v) { try{ v.play(); }catch(e){} }
+  }
+  document.querySelectorAll('.shot-link[data-video]').forEach(function(box){
+    box.addEventListener('click',function(){ mountPlayer(box); });
+  });
 </script>
 
 <!-- ===== 图片放大查看器（原生实现，独立命名空间 pfz-，无外部依赖） ===== -->
